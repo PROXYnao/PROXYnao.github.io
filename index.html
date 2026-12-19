@@ -72,5 +72,18 @@ body {
 
   <h2>o mnie</h2>
   <p> kogo by to interesowało? Beeeeka</p>
+<script>
+  for (let i=0; i<60;i++) {
+    const kropka = document.createElement('span');
+    kropka.className = 'kropka';
+    const rozmiar = math.random()*4+2;
+    kropka.style.width=rozmiar+'px';
+    kropka.style.height=rozmiar+'px';
+    kropka.style.left=math.random()*100+'vw';
+    kropka.style.animationDuration=(math.random()*6+4)+'s';
+    kropka.style.animationDelay=(math.random()*6)+'s';
+    document.body.appendChild(kropka);
+  }
+</script>
 </body>
 </html>
