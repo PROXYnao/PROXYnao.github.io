@@ -64,25 +64,50 @@ body {
     @keyframes spadanie{
       to {transform: translateY(110vh);}
     }
+    html {
+      scroll-behavior:smooth;
+    }
+    nav{
+      margin:30px 0;
+    }
+    nav a{
+      color: @f0eaff;
+    background: #2a1454;
+    border: 1px solid #8b5cff;
+    border-radius:999px;
+    padding: 10px 18px;
+    margin:5px;
+    text-decoration:none;
+    display:lnline-block;
+    }
+    nav a:hover {
+      background: #4b2a8f;
+      box-shadow:0 0 15px #8b5cff
+    }
     </style>
 </head>
 <body>
   <h1>Nauka po godzinach</h1>
   <p>Moje notatki z biologii, muzyka i rysunki.</p>
-
-  <h2>Notatki z biologii</h2>
+<nav>
+  <a href="#notatki">Notatki</a>
+  <a href="#muzyka">Muzyka</a>
+  <a href="#rysunki">Rysunki</a>
+  <a href="#omnie">O mnie</a>
+</nav>
+  <h2 id="Notatki z biologii">Notatki z biologii</h2>
 <article>
   <h3>Asystentka stomatologiczna</h3>
   <p>to co sie tutaj dowiedziałam</p>
 </article>
 
-  <h2>Muzyka</h2>
+  <h2 id="Muzyka">Muzyka</h2>
   <p>my music corner <3</p>
 
-  <h2>Rysunki</h2>
+  <h2 id="Rysunki">Rysunki</h2>
   <p>moje bazgroły</p>
 
-  <h2>o mnie</h2>
+  <h2 id="O mnie">O mnie</h2>
   <p> kogo by to interesowało? Beeeeka</p>
 <script>
   for (let i=0; i<60;i++) {
