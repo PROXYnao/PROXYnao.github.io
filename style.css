@@ -92,3 +92,34 @@ nav a:hover {
 @keyframes spadanie {
   to { transform: translateY(110vh); }
 } 
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+.galeria figure {
+  background: #211a38;
+  border: 1px solid #8b5cff;
+  border-radius: 16px;
+  padding: 15px;
+  margin: 0;
+  box-shadow: 0 0 20px rgba(139, 92, 255, 0.4);
+  transition: transform 0.3s;
+}
+.galeria figure:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(183, 156, 255, 0.8);
+}
+.galeria img {
+  max-width: 280px;
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+.galeria figcaption {
+  margin-top: 10px;
+  color: #d6c2ff;
+}
